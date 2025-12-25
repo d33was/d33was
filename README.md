@@ -1,6 +1,6 @@
 # 👋 Hi there! I'm Diwas
 
-🎓 I'm a 2nd year Computer Engineering student with a deep passion for **programming**, **graphics designing**, and **digital marketing**.
+🎓 I'm a 3rd year Computer Engineering student with a deep passion for **programming**, **graphics designing**, and **digital marketing**.
 
 ---
 
